@@ -30,7 +30,7 @@ fb-clean is an independent project. It is not made or endorsed by Facebook or Me
 - `content/cleaner.js` is the dashboard. It processes entries one at a time, with a 10 second pause between them (`DELAY_MS`).
 - Nothing is clicked if the page name does not match the selected entry, or if you are not a friend or member.
 - Groups are skipped when Facebook's leave box mentions admins or deleting the group.
-- The run stops if Facebook shows a login, security check or "temporarily blocked" message, if the worker window is closed, or after 3 failures in a row.
+- The run stops if Facebook shows a login, security check or "temporarily blocked" message, if the worker window is closed, or after 20 failures in a row.
 - Closing the dashboard, or closing or reloading its tab, also ends the run after the current entry.
 
 ## Risks and limits
