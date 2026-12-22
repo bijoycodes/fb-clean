@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "fb-clean",
+  "version": "0.4.0",
+  "description": "Review Facebook friends and groups, then unfriend, leave or unfollow the ones you select.",
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["https://www.facebook.com/*"],
+  "action": { "default_title": "fb-clean", "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }, "default_popup": "popup/popup.html" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://www.facebook.com/*"],
+    "js": ["content/actions.js", "content/cleaner.js"],
+    "css": ["content/cleaner.css"],
+    "run_at": "document_idle"
+  }]
+}

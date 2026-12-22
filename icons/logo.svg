@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="fb-clean">
+  <defs>
+    <clipPath id="keep"><path d="M0 0H70L48 128H0z"/></clipPath>
+    <clipPath id="wiped"><path d="M79 0H128V128H57z"/></clipPath>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="#0E5E5A"/>
+  <g fill="#fff" clip-path="url(#keep)"><circle cx="64" cy="43" r="22"/><path d="M21 107c0-23 18-37 43-37s43 14 43 37z"/></g>
+  <g fill="#6FD3C0" clip-path="url(#wiped)"><circle cx="64" cy="43" r="22"/><path d="M21 107c0-23 18-37 43-37s43 14 43 37z"/></g>
+</svg>

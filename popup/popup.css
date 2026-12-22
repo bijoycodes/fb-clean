@@ -1,0 +1,13 @@
+*{box-sizing:border-box}
+body{margin:0;width:300px;background:#fff;color:#15302f;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{display:flex;align-items:center;gap:4px;padding:12px 18px 12px 10px;background:#0e5e5a;color:#fff}
+h1{margin:0;font:700 28px/1 ui-rounded,"SF Pro Rounded",system-ui,sans-serif;letter-spacing:-.02em}
+main{padding:18px}
+p{margin:0}
+#message{font-size:15px}
+button{width:100%;margin-top:14px;padding:12px;border:0;border-radius:12px;background:#0e5e5a;color:#fff;font-family:inherit;font-size:15px;font-weight:650;cursor:pointer}
+button:hover{background:#0a4845}
+button:focus-visible{outline:2px solid #0e5e5a;outline-offset:2px}
+#status{margin-top:10px;color:#b3264a;font-size:13px}
+#status:empty{display:none}
+.note{margin-top:14px;color:#56706e;font-size:12px}
