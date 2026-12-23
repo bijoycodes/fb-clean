@@ -4,7 +4,7 @@
   window.__fbCleanLoaded = true;
 
   const state = { kind: "unknown", entries: [], selected: new Set(), panel: null, filter: "", results: new Map(), scanned: false, run: null };
-  const DELAY_MS = 10000; // pause between two removals
+  const DELAY_MS = 1000; // pause between two removals
   const MAX_FAILURES = 20; // stop after this many failures in a row
   const VERBS = { unfriend: "Unfriend", leave: "Leave", unfollow: "Unfollow" };
   const RESERVED_PATHS = new Set(["friends", "groups", "watch", "marketplace", "reel", "reels", "gaming", "messages", "notifications", "bookmarks", "events", "pages", "saved", "memories", "settings", "help", "me", "home.php", "stories", "ads", "privacy", "policies", "login", "search"]);
